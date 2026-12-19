@@ -15,8 +15,8 @@ Die Seite ist eine Datei `index.html` (Bilder eingebettet) plus `vorschau.jpg` f
 
 ### Trick: pro Bewerbung ein eigener Link
 Schreib in jede Bewerbung einen eigenen Link, z.B.
-- https://talhagoez.github.io/?ref=migros
-- https://talhagoez.github.io/?ref=swisscom
+- https://talhagoez.github.io/Portfolio/?ref=migros
+- https://talhagoez.github.io/Portfolio/?ref=swisscom
 GoatCounter zeigt dann unter "Referrers" genau, welche Firma den Link geöffnet hat.
 Die Seite begrüsst den Besucher zusätzlich mit "Willkommen, Team Migros!" und füllt das Feld Firma im Formular vor.
 
